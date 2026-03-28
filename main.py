@@ -1,0 +1,11 @@
+1.pip install django
+
+
+
+
+
+
+
+
+
+
